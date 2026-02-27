@@ -1,3 +1,14 @@
-.aws/credentials
-.terraform/
-.terraform*
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+instance/
+*.db
+*.sqlite3
